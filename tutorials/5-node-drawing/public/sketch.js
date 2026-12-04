@@ -4,7 +4,7 @@ function setup() {
     createCanvas(200, 200);
     background(55);
 
-    socket =  socket.io.connect('http://127.0.0.1:3000')
+    socket =  socket.io.connect('http://localhost:3000');
 }
 
 function draw() {
