@@ -7,6 +7,9 @@
     --overlay: #2B2C2B99;
     --accent-type1: ;
 
+    --alt-accent1: #BCD6BE;
+    --alt-accent2: #d8dbe9;
+
 
     --accent-type1: #c2c6d5;
     --accent-type2a: #12235e;
@@ -83,7 +86,16 @@ main {
 
 .catalog-content {
     max-width: 85rem;
-    margin: 0 auto 7rem auto;
+    margin: 0;
+
+}
+
+.produce-item {
+    padding: 1rem;
+    background-color: var(--bg-color-2);
+    color: var(--font);
+    border-radius: 3rem;
+    box-shadow: 3px 3px 5px var(--alt-accent2);
 
 }
 
@@ -101,8 +113,9 @@ main {
     border-radius: 2rem;
 
     text-decoration: none;
-    color: var(--);
+
 }
+
 .return {
     color: var(--font);
 
@@ -195,17 +208,6 @@ main {
     }
 } */
 
-.flex-container {
-    display: flex;
-    justify-content:space-between;
-    align-items: center;
-    margin: 2rem 1rem 2rem 1rem;
-    padding: 1.5rem;
-    outline: .2rem solid var(--accent-2);
-    border-radius: 1rem;
-
-}
-
 .flex-container-grid {
     display: flex;
     flex-wrap: wrap;
@@ -217,6 +219,10 @@ main {
 }
 
 .flex-item-grid {
-    flex: 1 0 25rem;
+    flex: 1rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
 }
