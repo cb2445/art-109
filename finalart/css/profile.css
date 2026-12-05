@@ -1,0 +1,276 @@
+/* ````````````````````````Color Palette```````````````````````` */
+
+:root {
+    --bg-color-1: #F8F9FF;
+    --bg-color-2: #E0E3F0;
+    --font: #2B2C2B;
+    --overlay: #2B2C2B99;
+    --accent-type1: ;
+
+    --alt-accent1: #BCD6BE;
+    --alt-accent2: #d8dbe9;
+
+
+    --accent-type1: #c2c6d5;
+    --accent-type2a: #12235e;
+    --accent-type2b: #12235e99;
+
+    --bg-1: url("../images/bg.png");
+    /* --bg-2: url("../images/PortfolioIntro1.jpg"); */
+
+}
+
+/* ````````````````````````CSS Resets```````````````````````` */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ````````````````````````Accessibility Resets```````````````````````` */
+html {
+    font-size: 100%;
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+
+}
+
+/* ````````````````````````General CSS```````````````````````` */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background-image: var(--bg-1);
+
+    color: var(--font);
+    font-size: 1.5rem;
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+header {
+    padding: 3rem auto;
+    margin-top: 3rem;
+    background-color: #ffffff;
+    color: var(--overlay);
+    text-align: center;
+
+    padding: 1rem;
+    border: var(--bg-color-2) .5rem solid;
+
+}
+
+main {
+
+    margin-top: 2rem;
+    padding: 1rem auto;
+    text-align: center;
+
+}
+
+.catalog-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.catalog-content {
+    max-width: 85rem;
+    margin: 0;
+
+}
+
+.produce-item {
+    padding: 1rem;
+    background-color: var(--bg-color-2);
+    color: var(--font);
+    border-radius: 3rem;
+    box-shadow: 3px 3px 5px var(--alt-accent2);
+
+}
+
+.fruit-content {
+    max-width: 40rem;
+    margin: 1rem auto auto auto;
+
+}
+
+.fruit-img {
+    object-fit: none;
+}
+
+.fruit-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#canvas-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+canvas {
+    display: flex;
+}
+
+
+
+
+
+.enter {
+    background-color: #ffffff;
+    color: var(--font);
+
+    padding: 1rem;
+    border: var(--accent-type2a) .3rem solid;
+    border-radius: 2rem;
+
+    text-decoration: none;
+
+}
+
+.return {
+    color: var(--font);
+
+    text-decoration: none;
+}
+
+.accent-type1 {
+    color: var(--accent-type1);
+    font-size: 1.5rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: var(--alt2) 1px 1px 0;
+
+}
+
+/* @media (max-width: 450px) {
+    .accent-1 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .accent-1 {
+        font-size: 1rem;
+    }
+} */
+
+.accent-type2 {
+    color: var(--accent-type2a);
+    font-size: 5rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
+}
+
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
+    }
+} */
+
+.accent-type2b {
+    color: var(--accent-type2a);
+    font-size: 2rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
+}
+
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
+    }
+} */
+
+.accent-type3 {
+    color: var(--accent-type2b);
+    font-size: 1.2rem;
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
+}
+
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
+    }
+} */
+
+.accent-type3b {
+    color: var(--accent-type2b);
+    font-size: 1rem;
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
+}
+
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
+    }
+} */
+
+.flex-container-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: stretch;
+    margin: 2rem;
+
+}
+
+.flex-item-grid {
+    flex: 1rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.split-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: auto;
+    gap: 1rem 10rem;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.split-1 {
+    width: auto;
+    height: auto;
+}
+
+.split-2 {
+    width: auto;
+    height: auto;
+}

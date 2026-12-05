@@ -69,6 +69,7 @@ header {
 main {
 
     margin-top: 10rem;
+    margin-bottom: 10rem;
     padding: 1rem auto;
     text-align: center;
 
@@ -87,6 +88,11 @@ main {
     padding: 1rem;
 }
 
+footer {
+    font-size: 1rem;
+    color: var(--overlay);
+    text-align: center;
+}
 
 
 
