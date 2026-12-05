@@ -1,11 +1,12 @@
 async function setup() {
-    createCanvas(500, 500);
+    createCanvas(400, 400);
     // background(240);
 
     img = await loadImage('../images/apple.png');
     bg = await loadImage('../images/receipt.png');
 
-    canvas.parent(canvas-div);
+    canvas.parent(canvas-container);
+
 }
 
 function draw(){

@@ -116,7 +116,7 @@ main {
     
 }
 
-#canvas-div {
+#canvas-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -260,17 +260,23 @@ canvas {
     align-items: center;
     width: auto;
     height: auto;
-    gap: 1rem 10rem;
-    padding: 1rem;
+    /* gap: 1rem 10rem;
+    padding: 1rem; */
     flex-wrap: wrap;
 }
 
 .split-1 {
+    flex: 1;
     width: auto;
     height: auto;
+    position: relative;
+    max-width: 500px;
 }
 
 .split-2 {
+    flex: 1;
     width: auto;
     height: auto;
+    position: relative;
+    max-width: 500;
 }
