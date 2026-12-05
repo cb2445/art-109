@@ -5,8 +5,12 @@
     --bg-color-2: #E0E3F0;
     --font: #2B2C2B;
     --overlay: #2B2C2B99;
-    --accent-1: #BCD6BE;
-    --accent-2: #AABCE4;
+    --accent-type1: ;
+
+
+    --accent-type1: #c2c6d5;
+    --accent-type2a: #12235e;
+    --accent-type2b: #12235e99;
 
     --bg-1: url("../images/bg.png");
     /* --bg-2: url("../images/PortfolioIntro1.jpg"); */
@@ -41,353 +45,177 @@ html {
 body {
 
     background-image: var(--bg-1);
+
     color: var(--font);
     font-size: 1.5rem;
-    font-family: "Nothing You Could Do", cursive;
+    font-family: "Sniglet", system-ui;
     font-weight: 400;
     font-style: normal;
-    cursor: none;
 
 }
 
 header {
     padding: 3rem auto;
     margin-top: 3rem;
-    background-color: var(--bg-color-1);
+    background-color: #ffffff;
     color: var(--overlay);
     text-align: center;
+
+    padding: 1rem;
+    border: var(--bg-color-2) .5rem solid;
 
 }
 
 main {
-    margin-top: 5rem;
+
+    margin-top: 10rem;
     padding: 1rem auto;
     text-align: center;
 
 }
 
-main a {
-
-    text-decoration: none;
-    color: var(--font);
-
-}
-
-
-main h2 {
-
-    text-align: left;
+.catalog-content {
+    max-width: 85rem;
+    margin: 0 auto 7rem auto;
 
 }
 
-main p {
-
-    color: var(--font);
-    font-size: 1.5rem;
-    text-align: left;
-
-}
-
-footer {
-    margin: 2rem;
-    color: var(--font);
-    font-size: 1rem;
-}
-
-.opener {
+.catalog-section {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
-    width: auto;
-    height: auto;
+    padding: 1rem;
 }
 
-.mascot {
-    width: 10%;
-}
 
-.cursor-chaser {
-    width: 2em;
-    height: 2em;
-    pointer-events: none;
-    z-index: 999;
 
-    position: fixed;
-    pointer-events: none;
 
-}
 
 .enter {
-
-    border-bottom: var(--accent-2) .5rem double;
-    text-decoration: none;
+    background-color: #ffffff;
     color: var(--font);
-    font-size: 2rem;
+
+    padding: 1rem;
+    border: var(--accent-type2a) .3rem solid;
+    border-radius: 2rem;
+
+    text-decoration: none;
+    color: var(--);
+}
+.return {
+    color: var(--font);
+
+    text-decoration: none;
+}
+
+.accent-type1 {
+    color: var(--accent-type1);
+    font-size: 1.5rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: var(--alt2) 1px 1px 0;
 
 }
 
-.split-flex1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    width: 100%;
-    height: auto;
-    flex-wrap: wrap;
-    background-color: var(--bg-color-2);
-    padding: 0rem;
-    margin-bottom: 5rem;
-}
-
-@media (max-width: 500px) {
-    .split-flex1 {
-        font-size: 1rem;
-    }
-}
-
-@media (max-width: 300px) {
-    .split-flex1 {
+/* @media (max-width: 450px) {
+    .accent-1 {
         font-size: 1.5rem;
     }
 }
 
-.split-flex2 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    width: auto;
-    height: auto;
-    flex-wrap: wrap;
-}
+@media (max-width: 380px) {
+    .accent-1 {
+        font-size: 1rem;
+    }
+} */
 
-.split-1 {
-    display: flex;
-    flex-direction: column;
-    justify-content: left;
-    width: auto;
-    height: auto;
-    padding: 1rem;
-
-}
-
-.split-2 {
-    display: flex;
-    justify-content: center;
-    width: auto;
-    height: auto;
-    color: var(--overlay);
-    font-size: 1rem;
-    padding: 1rem;
-
-}
-
-.split-a {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    width: 25%;
-    height: auto;
-    text-align: center;
-}
-
-.split-b {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    width: 25%;
-    height: auto;
-    text-align: center;
-}
-
-.split-c {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    width: 25%;
-    height: auto;
-    text-align: center;
-}
-
-.split-flex-profiles {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    gap: 20rem;
-    width: 100%;
-    height: auto;
-    flex-wrap: wrap;
-    margin-bottom: 5rem;
-}
-
-.accent-2 {
-    color: var(--accent-1);
+.accent-type2 {
+    color: var(--accent-type2a);
+    font-size: 5rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     /* text-shadow: var(--alt2) 1px 1px 0; */
 
 }
 
-.bar-text {
-    font-family: "Libre Barcode 128 Text", system-ui;
-    font-size: 3rem;
-}
-
-.plush {
-    max-width: 60%;
-}
-
-.archive-profiles {
-    font-size: 2.5rem;
-}
-
-@media (max-width: 980px) {
-    .archive-profiles {
-        font-size: 2rem;
-    }
-}
-
-@media (max-width: 780px) {
-    .archive-profiles {
+/* @media (max-width: 380px) {
+    .accent-2 {
         font-size: 1.5rem;
     }
+} */
+
+.accent-type2b {
+    color: var(--accent-type2a);
+    font-size: 2rem;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
 }
 
-@media (max-width: 590px) {
-    .archive-profiles {
-        font-size: 1rem;
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
     }
-}
+} */
 
-.items-grid {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 1rem;
-    flex-wrap: wrap;
-
-}
-
-.container-drink {
-    position: relative;
-    width: 10%;
-    rotate: -.5rad;
-    margin: 0rem 3rem;
+.accent-type3 {
+    color: var(--accent-type2b);
+    font-size: 1.2rem;
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
 
 }
 
-.container-bag {
-    position: relative;
-    width: 30%;
-    margin: 0rem 3rem;
-}
-
-.container-clip {
-    position: relative;
-    width: 20%;
-    rotate: .2rad;
-    margin: 0rem 3rem;
-}
-
-.container-perfume {
-    position: relative;
-    width: 20%;
-    rotate: .1rad;
-    margin: 0rem 3rem;
-}
-
-.container-lip {
-    position: relative;
-    width: 10%;
-    rotate: .1rad;
-    margin: 0rem 3rem;
-}
-
-@media (max-width: 900px) {
-    .container-drink .container-lip {
-        width: 50%;
-        margin: 0 1rem;
-
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
     }
+} */
 
-    .container-bag .container-clip .container-perfume {
-        width: 100%;
-        margin: 0 1rem;
-    }
-}
-
-@media (max-width: 780px) {}
-
-
-.items-image {
-    opacity: 1;
-    display: block;
-    width: 100%;
-    height: auto;
-    transition: .3s ease;
-    backface-visibility: hidden;
-}
-
-.overlay {
-    transition: .5s ease;
-    opacity: 0;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    z-index: 999;
-}
-
-.container-drink:active .items-image {
-    opacity: .3;
-}
-
-.container-drink:active .overlay {
-    opacity: 1;
-}
-
-.container-bag:active .items-image {
-    opacity: .3;
-}
-
-.container-bag:active .overlay {
-    opacity: 1;
-}
-
-.container-clip:active .items-image {
-    opacity: .3;
-}
-
-.container-clip:active .overlay {
-    opacity: 1;
-}
-
-.container-perfume:active .items-image {
-    opacity: .3;
-}
-
-.container-perfume:active .overlay {
-    opacity: 1;
-}
-
-.container-lip:active .items-image {
-    opacity: .3;
-}
-
-.container-lip:active .overlay {
-    opacity: 1;
-}
-
-.items-text {
-    background-color: var(--accent-2);
-    color: white;
+.accent-type3b {
+    color: var(--accent-type2b);
     font-size: 1rem;
-    padding: 1rem 2rem;
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* text-shadow: var(--alt2) 1px 1px 0; */
+
 }
 
-@media (max-width: 590px) {
-    .items-text {
-        font-size: .5rem;
+/* @media (max-width: 380px) {
+    .accent-2 {
+        font-size: 1.5rem;
     }
+} */
+
+.flex-container {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: 2rem 1rem 2rem 1rem;
+    padding: 1.5rem;
+    outline: .2rem solid var(--accent-2);
+    border-radius: 1rem;
+
+}
+
+.flex-container-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: stretch;
+    margin: 2rem;
+
+}
+
+.flex-item-grid {
+    flex: 1 0 25rem;
+
 }
