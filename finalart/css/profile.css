@@ -1,8 +1,8 @@
 /* ````````````````````````Color Palette```````````````````````` */
 
 :root {
-    --bg-color-1: #F8F9FF;
-    --bg-color-2: #E0E3F0;
+    --bg-color-1: #ffffff;
+    --bg-color-2: #edf0ff;
     --font: #2B2C2B;
     --overlay: #2B2C2B99;
     --accent-type1: ;
@@ -16,8 +16,6 @@
     --accent-type2b: #12235e99;
 
     --bg-1: url("../images/bg.png");
-    /* --bg-2: url("../images/PortfolioIntro1.jpg"); */
-
 }
 
 /* ````````````````````````CSS Resets```````````````````````` */
@@ -58,13 +56,12 @@ body {
 }
 
 header {
-    padding: 3rem auto;
+    padding: 4rem auto;
     margin-top: 3rem;
     background-color: #ffffff;
     color: var(--overlay);
     text-align: center;
 
-    padding: 1rem;
     border: var(--bg-color-2) .5rem solid;
 
 }
@@ -75,6 +72,15 @@ main {
     padding: 1rem auto;
     text-align: center;
 
+}
+
+main h1 {
+    font-size: 2.5rem;
+}
+
+main h2,
+h3 {
+    font-size: 1.5rem;
 }
 
 .catalog-section {
@@ -113,18 +119,79 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+
 }
 
 #canvas-container {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex: 1;
 
 }
 
 canvas {
+    display: block;
+}
+
+.info-card {
+    text-align: left;
+    font-family: "Livvic", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.sub-title {
+    font-family: "Livvic", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+
+    color: var(--overlay);
+}
+
+.char-details {
+    font-family: "Livvic", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 1.2rem;
+
+    color: var(--overlay);
+
+    padding: 1rem;
+}
+
+.entry-section {
     display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--bg-color-2);
+    max-width: 75%;
+
+}
+
+.left-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+
+    color: var(--accent-type2a);
+    max-width: auto;
+
+}
+
+.char-wishes {
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+
+    color: var(--font);
+    max-width: 45%;
+
+    font-size: 1rem;
+    padding: 1rem;
 }
 
 
@@ -256,27 +323,28 @@ canvas {
 
 .split-flex {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    width: auto;
-    height: auto;
-    /* gap: 1rem 10rem;
-    padding: 1rem; */
-    flex-wrap: wrap;
-}
+    gap: 3rem;
+    max-width: 100%;
 
-.split-1 {
-    flex: 1;
-    width: auto;
-    height: auto;
-    position: relative;
-    max-width: 500px;
+    flex-wrap: wrap;
+
 }
 
 .split-2 {
-    flex: 1;
-    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     height: auto;
-    position: relative;
-    max-width: 500;
+    margin-top: 4rem;
+
+    padding: 2rem;
+    background-color: var(--bg-color-1);
+    border-radius: 3rem;
+
+    border: var(--accent-type2a) .5rem solid;
+
+    flex: 1;
+
 }
