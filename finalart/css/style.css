@@ -4,13 +4,14 @@
     --bg-color-1: #F8F9FF;
     --bg-color-2: #E0E3F0;
     --font: #2B2C2B;
-    --overlay: #2B2C2B99;
+    --overlay: #12235e99;
     --accent-type1: ;
 
 
     --accent-type1: #c2c6d5;
-    --accent-type2a: #12235e;
+    --accent-type2a: #14b2f0;
     --accent-type2b: #12235e99;
+    --accent-type2c: #f0e114;
 
     --bg-1: url("../images/bg.png");
     /* --bg-2: url("../images/PortfolioIntro1.jpg"); */
@@ -102,7 +103,7 @@ footer {
     color: var(--font);
 
     padding: 1rem;
-    border: var(--accent-type2a) .3rem solid;
+    border: var(--accent-type2c) .3rem solid;
     border-radius: 2rem;
 
     text-decoration: none;
