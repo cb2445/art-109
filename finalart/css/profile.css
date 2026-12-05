@@ -176,7 +176,7 @@ canvas {
     justify-content: center;
     align-items: center;
 
-    max-width: 23%;
+    max-width: 25%;
 }
 
 #quote {
@@ -195,6 +195,8 @@ canvas {
 
     background-color: var(--bg-color-2);
     max-width: 75%;
+
+    padding-right: 1rem;
 
 }
 

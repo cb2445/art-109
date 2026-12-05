@@ -14,9 +14,9 @@ async function setup() {
 function draw() {
     let amplitude = 20;
     let speed = 0.05;
-    let y = 75 + sin(frameCount * speed) * amplitude;
+    let y = 30 + sin(frameCount * speed) * amplitude;
 
     image(bg, 0, 0, 450, 450);
-    image(img, 75, y, 300, 300);
+    image(img, 75, y, 300, 390);
 
 }

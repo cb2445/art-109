@@ -17,6 +17,6 @@ function draw() {
     let y = 75 + sin(frameCount * speed) * amplitude;
 
     image(bg, 0, 0, 450, 450);
-    image(img, 75, y, 300, 300);
+    image(img, 55, y, 340, 290);
 
 }
