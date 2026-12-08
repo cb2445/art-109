@@ -116,6 +116,14 @@ footer {
 
 }
 
+#back-arrow {
+    font-size: 2.5rem;
+    color: var(--accent-type2b);
+    text-decoration: none;
+
+    translate: -50rem .5rem;
+}
+
 .fruit-content {
     max-width: 40rem;
     margin: 1rem auto auto auto;
